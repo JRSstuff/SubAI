@@ -103,9 +103,10 @@ export async function submitFirestoreReport(data: {
   reporterName?: string;
   reporterId?: string | null;
   aiCategories?: string;
+  referenceNo?: string;
 }) {
   const timestampRef = Math.floor(1000 + Math.random() * 9000);
-  const referenceNo = `TL-${new Date().getFullYear()}-${timestampRef}`;
+  const referenceNo = data.referenceNo || `TL-${new Date().getFullYear()}-${timestampRef}`;
   const nowIso = new Date().toISOString();
 
   const reportsCol = collection(db, "reports");

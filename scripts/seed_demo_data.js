@@ -47,7 +47,7 @@ async function seed() {
     // --- SUBMITTED (Awaiting Triage) ---
     {
       id: 'demo-rep-01',
-      reference_no: 'REF-2026-081',
+      reference_no: 'TL-2026-081',
       site_id: 'ustp-cdo-main',
       reporter_id: 'user-cdo-cit1',
       reporter_name: 'Engr. Danica Flores',
@@ -67,7 +67,7 @@ async function seed() {
     },
     {
       id: 'demo-rep-02',
-      reference_no: 'REF-2026-082',
+      reference_no: 'TL-2026-082',
       site_id: 'ustp-cdo-main',
       reporter_id: 'user-cdo-cit2',
       reporter_name: 'Capt. Mateo Rodriguez',
@@ -87,7 +87,7 @@ async function seed() {
     },
     {
       id: 'demo-rep-03',
-      reference_no: 'REF-2026-083',
+      reference_no: 'TL-2026-083',
       site_id: 'ustp-cdo-main',
       reporter_id: 'user-cdo-cit3',
       reporter_name: 'Bea Clarisse Santos',
@@ -109,7 +109,7 @@ async function seed() {
     // --- VERIFIED (Active Dispatched Tasks) ---
     {
       id: 'demo-rep-04',
-      reference_no: 'REF-2026-074',
+      reference_no: 'TL-2026-074',
       site_id: 'ustp-cdo-main',
       reporter_id: 'user-cdo-cit4',
       reporter_name: 'Aldren Macasarte',
@@ -145,7 +145,7 @@ async function seed() {
     },
     {
       id: 'demo-rep-05',
-      reference_no: 'REF-2026-075',
+      reference_no: 'TL-2026-075',
       site_id: 'ustp-cdo-main',
       reporter_id: 'user-cdo-cit5',
       reporter_name: 'Karlo Pimentel',
@@ -181,7 +181,7 @@ async function seed() {
     },
     {
       id: 'demo-rep-06',
-      reference_no: 'REF-2026-076',
+      reference_no: 'TL-2026-076',
       site_id: 'ustp-cdo-main',
       reporter_id: 'user-cdo-cit6',
       reporter_name: 'Rowena Alcantara',
@@ -219,7 +219,7 @@ async function seed() {
     // --- NEEDS INSPECTION ---
     {
       id: 'demo-rep-07',
-      reference_no: 'REF-2026-077',
+      reference_no: 'TL-2026-077',
       site_id: 'ustp-cdo-main',
       reporter_id: 'user-cdo-cit7',
       reporter_name: 'Jerome Tan',
@@ -242,7 +242,7 @@ async function seed() {
     },
     {
       id: 'demo-rep-08',
-      reference_no: 'REF-2026-078',
+      reference_no: 'TL-2026-078',
       site_id: 'ustp-cdo-main',
       reporter_id: 'user-cdo-cit8',
       reporter_name: 'Maria Elena Lim',
@@ -267,7 +267,7 @@ async function seed() {
     // --- REJECTED ---
     {
       id: 'demo-rep-09',
-      reference_no: 'REF-2026-079',
+      reference_no: 'TL-2026-079',
       site_id: 'ustp-cdo-main',
       reporter_id: 'user-cdo-cit9',
       reporter_name: 'Anonymous Submitter',
@@ -289,10 +289,10 @@ async function seed() {
       }],
     },
 
-    // --- DUPLICATE (Linked to REF-2026-081) ---
+    // --- DUPLICATE (Linked to TL-2026-081) ---
     {
       id: 'demo-rep-10',
-      reference_no: 'REF-2026-080',
+      reference_no: 'TL-2026-080',
       site_id: 'ustp-cdo-main',
       reporter_id: 'user-cdo-cit10',
       reporter_name: 'Samuel Oca',
@@ -305,7 +305,7 @@ async function seed() {
       duplicate_of_id: 'demo-rep-01',
       reviewed_at: iso(0, 2),
       reviewer_id: 'rev-cdo-officer',
-      review_notes: 'Duplicate report of REF-2026-081. Linked to primary ticket to maintain accurate mass ledger.',
+      review_notes: 'Duplicate report of TL-2026-081. Linked to primary ticket to maintain accurate mass ledger.',
       dataset_origin: 'presentation_demo',
       is_demo: true,
       created_at: iso(0, 1),
@@ -339,7 +339,7 @@ async function seed() {
       dataset_origin: 'presentation_demo',
       is_demo: true,
       report: {
-        reference_no: 'REF-2026-074',
+        reference_no: 'TL-2026-074',
         location_name: 'CM Recto Highway Box Culvert Inflow',
         photo_url: '/demo/drainage_4.png',
         description: 'Critical inflow culvert submerged with mud, discarded PET bottles, and floating debris.',
@@ -360,7 +360,7 @@ async function seed() {
       dataset_origin: 'presentation_demo',
       is_demo: true,
       report: {
-        reference_no: 'REF-2026-075',
+        reference_no: 'TL-2026-075',
         location_name: 'Cogon Public Market Perimeter Gutter',
         photo_url: '/demo/drainage_5.png',
         description: 'Market vegetable refuse, corrugated boxes, and plastic packaging obstructing sidewalk curb inlet.',
@@ -381,7 +381,7 @@ async function seed() {
       dataset_origin: 'presentation_demo',
       is_demo: true,
       report: {
-        reference_no: 'REF-2026-076',
+        reference_no: 'TL-2026-076',
         location_name: 'Macasandig Riverside Canal Cross-Drain',
         photo_url: '/demo/drainage_6.png',
         description: 'Heavy bamboo sticks, plastic containers, and household waste restricting outfall volume to the river.',
@@ -415,7 +415,7 @@ async function seed() {
       dataset_origin: 'presentation_demo',
       is_demo: true,
       report: {
-        reference_no: 'REF-2026-071',
+        reference_no: 'TL-2026-071',
         location_name: 'USTP Entrance Main Highway Culvert',
         photo_url: '/demo/drainage_1.png',
       },
@@ -444,7 +444,7 @@ async function seed() {
       dataset_origin: 'presentation_demo',
       is_demo: true,
       report: {
-        reference_no: 'REF-2026-070',
+        reference_no: 'TL-2026-070',
         location_name: 'Bitan-ag Creek Culvert Inflow Point',
         photo_url: '/demo/drainage_3.png',
       },
@@ -470,7 +470,7 @@ async function seed() {
       dataset_origin: 'presentation_demo',
       is_demo: true,
       report: {
-        reference_no: 'REF-2026-072',
+        reference_no: 'TL-2026-072',
         location_name: 'Lapasan Coastal Ditch Outlet',
         photo_url: '/demo/drainage_5.png',
       },
@@ -481,6 +481,39 @@ async function seed() {
     await setDoc(doc(db, 'cleanup_tasks', t.id), t);
   }
   console.log(`Saved ${activeTasks.length + completedTasks.length} demo cleanup tasks.`);
+
+  // ─── 2B. SEED COLLECTION BATCHES FOR MASS BALANCE ───
+  let batchIdx = 1;
+  for (const t of completedTasks) {
+    if (t.is_unmeasured) {
+      await setDoc(doc(db, 'collection_batches', `demo-batch-unmeasured-${t.id}`), {
+        task_id: t.id,
+        material_category: 'residual_waste',
+        measured_kg: 0,
+        measurement_basis: 'unmeasured',
+        before_photo_url: t.before_photo_url || null,
+        after_photo_url: t.after_photo_url || null,
+        dataset_origin: 'presentation_demo',
+        is_demo: true,
+        collected_at: t.completed_at || iso(1, 0),
+      });
+    } else if (Array.isArray(t.batches)) {
+      for (const b of t.batches) {
+        await setDoc(doc(db, 'collection_batches', `demo-batch-${batchIdx++}`), {
+          task_id: t.id,
+          material_category: b.category,
+          measured_kg: b.kg,
+          measurement_basis: 'scale_weighed',
+          before_photo_url: t.before_photo_url || null,
+          after_photo_url: t.after_photo_url || null,
+          dataset_origin: 'presentation_demo',
+          is_demo: true,
+          collected_at: t.completed_at || iso(1, 0),
+        });
+      }
+    }
+  }
+  console.log(`Saved ${batchIdx - 1} demo collection batches.`);
 
   // ─── 4. RECIPIENT HANDOVERS (Step 5 & 6) ───
   const demoHandovers = [

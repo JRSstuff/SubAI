@@ -65,6 +65,7 @@ export async function submitReportAction(formData: FormData): Promise<ActionResu
       }
     }
 
+    const customRefNo = (formData.get("referenceNo") as string) || undefined;
     const { report } = await submitFirestoreReport({
       locationName,
       latitude,
@@ -74,6 +75,7 @@ export async function submitReportAction(formData: FormData): Promise<ActionResu
       reporterName,
       reporterId: userId,
       aiCategories: aiCategoriesJson,
+      referenceNo: customRefNo,
     });
 
     return {

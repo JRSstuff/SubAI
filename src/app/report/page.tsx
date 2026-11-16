@@ -459,6 +459,10 @@ export default function ReportPage() {
         selectedCategories.length > 0 ? selectedCategories : ["residual_waste"]
       )
     );
+    if (typeof window !== "undefined") {
+      const demoRef = (window as any).__DEMO_REF__ || localStorage.getItem("subai_demo_ref");
+      if (demoRef) formData.append("referenceNo", demoRef);
+    }
 
     startTransition(async () => {
       const res = await submitReportAction(formData);

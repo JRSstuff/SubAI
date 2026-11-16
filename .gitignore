@@ -42,3 +42,6 @@ next-env.d.ts
 
 # Agent skills
 .agents/
+
+# Demo temporary recordings
+temp_recordings/
