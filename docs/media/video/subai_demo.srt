@@ -1,0 +1,71 @@
+1
+00:00:00,000 --> 00:00:15,000
+In Cagayan de Oro City, heavy rains cause drains to choke on plastic waste within 30 to 60 minutes, triggering flash floods across our streets.
+
+2
+00:00:15,000 --> 00:00:26,000
+Step 1: Citizen Intake. A citizen spots a choked culvert on C.M. Recto Avenue. Using the mobile web interface, they snap a photo.
+
+3
+00:00:26,000 --> 00:00:38,000
+SubAI compresses the photo under 300KB for weak networks. Gemini AI scans the photo, detecting PET bottles, sachets, and silt with verified receipt TL-2026-4821.
+
+4
+00:00:38,000 --> 00:00:49,000
+Step 2: Reviewer Triage Queue. Municipal dispatchers inspect the intake queue, using high-res zoom to inspect plastic choke.
+
+5
+00:00:49,000 --> 00:01:00,000
+Duplicate citizen reports are linked directly to master ticket TL-2026-4821, preventing redundant truck dispatches while logging audit history.
+
+6
+00:01:00,000 --> 00:01:12,000
+Step 3: Priority Matrix & Dispatch. Reviewers input Obstruction and Disruption scores, mathematically computing High Priority 5/5.
+
+7
+00:01:12,000 --> 00:01:22,000
+Dispatchers assign Facilities Operations Team 1 with a firm target date, removing favoritism from maintenance scheduling.
+
+8
+00:01:22,000 --> 00:01:34,000
+Step 4: Field Execution & Batch Weighing. Authorized crews open ticket TL-2026-4821, upload after-clearance proof, and log batch scale weights.
+
+9
+00:01:34,000 --> 00:01:46,000
+Crews weigh 30kg PET bottles, 4kg flexible packaging, 4kg residual, and 2kg silt. Remote ditches use the honest unmeasured toggle.
+
+10
+00:01:46,000 --> 00:01:57,000
+Step 5: Recycler Handover. 30kg of recovered PET is delivered to CDO MRF Lapasan. The facility accepts 24kg of clean plastic.
+
+11
+00:01:57,000 --> 00:02:08,000
+The 6kg rejected balance stays tracked in collector custody with digital weigh ticket proof—preventing contaminated waste leakage.
+
+12
+00:02:08,000 --> 00:02:18,000
+Step 6: Four-Eyes Handover Audit. Municipal reviewers inspect the uploaded scale receipt under Handovers.
+
+13
+00:02:18,000 --> 00:02:28,000
+Reviewers verify the accepted weight, confirm the handover, and permanently close work order TL-2026-4821.
+
+14
+00:02:28,000 --> 00:02:38,000
+Step 7: Operations Dashboard. Total Collected equals Recycled plus Custody Balance plus Residual and Silt.
+
+15
+00:02:38,000 --> 00:02:48,000
+Officials explore material breakdowns, toggle Live vs Demo modes, and export JSON audit telemetry with one click.
+
+16
+00:02:48,000 --> 00:02:58,000
+Bonus Modules: Interactive GIS map tracks drainage bottlenecks; Rain Bank calculates rooftop stormwater harvesting; and RBAC governs security.
+
+17
+00:02:58,000 --> 00:03:08,000
+From one citizen photo to a verified kilogram of recycled plastic—with evidence at every step.
+
+18
+00:03:08,000 --> 00:03:20,000
+Software ra atong product. Atong trabaho kay klarohon ang report, assignment ug evidence. SubAI: Circular Drainage for CDO.
